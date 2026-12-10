@@ -1,4 +1,4 @@
-const API_KEY = "YOUR_API_KEY";
+const API_KEY = "40d77a43628a34a6470e602bee34446c";
 const form = document.getElementById("weather-form");
 const input = document.getElementById("city-input");
 const result = document.getElementById("weather-result");
